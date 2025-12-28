@@ -1,0 +1,22 @@
+[
+  {
+    "speaker": "BOB",
+    "message": "Hello User! Production BOB is ready. I have advanced AI capabilities, real-time data access, and comprehensive system control. How can I assist you today?",
+    "timestamp": "17:08:35"
+  },
+  {
+    "speaker": "BOB",
+    "message": "Hello User! Production BOB is ready. I have advanced AI capabilities, real-time data access, and comprehensive system control. How can I assist you today?",
+    "timestamp": "17:08:35"
+  },
+  {
+    "speaker": "SYSTEM",
+    "message": "Microphone calibrated successfully",
+    "timestamp": "17:08:38"
+  },
+  {
+    "speaker": "BOB",
+    "message": "System status: CPU 16.5%, Memory 56.3%, Disk 90.5% used",
+    "timestamp": "17:09:32"
+  }
+]

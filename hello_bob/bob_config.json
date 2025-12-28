@@ -1,0 +1,29 @@
+{
+  "user_preferences": {
+    "user_name": "User",
+    "wake_word": "hello bob",
+    "voice_rate": 180,
+    "voice_volume": 0.9,
+    "default_browser": "chrome"
+  },
+  "api_keys": {
+    "openai_api_key": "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",
+    "openrouter_base_url": "https://openrouter.ai/api/v1",
+    "weather_api_key": "f738ef0a123a2b8c91a4a28f2c641dca",
+    "news_api_key": "26d6a3489fa64eb7be84e4e237705211",
+    "stock_api_key": ""
+  },
+  "system_settings": {
+    "enable_system_control": true,
+    "require_confirmation": true,
+    "listen_timeout": 5,
+    "phrase_time_limit": 8
+  },
+  "features": {
+    "enable_ai": true,
+    "enable_weather": true,
+    "enable_news": true,
+    "enable_stocks": true,
+    "enable_plugins": true
+  }
+}
